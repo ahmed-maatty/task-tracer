@@ -2,4 +2,5 @@ from django.apps import AppConfig
 
 
 class CrudConfig(AppConfig):
-    name = 'crud'
+    name = 'controllers'
+    label = 'crud'
